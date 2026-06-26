@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT Image 1:1 Reconstruction"
+  short_description: "Editable PPT reconstruction with visual QA"
+  default_prompt: "Use $ppt-image-1to1-reconstruction to convert this slide image into a 1:1 editable PPTX with before/after QA."
